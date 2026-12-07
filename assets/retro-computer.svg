@@ -1,0 +1,64 @@
+<svg viewBox="0 0 480 480" class="pixel-computer" xmlns="http://www.w3.org/2000/svg">
+            <style>
+              .type-cursor { opacity: 0; }
+              @media (prefers-reduced-motion: no-preference) {
+                :root:not(.motion-off) .type-mask {
+                  animation: type-line 6s steps(var(--characters), end) var(--delay) infinite both;
+                }
+                :root:not(.motion-off) .type-cursor {
+                  animation: cursor-travel 6s steps(var(--characters), end) var(--delay) infinite;
+                }
+                @keyframes type-line {
+                  from { width: 0; }
+                  15%, to { width: var(--line-width); }
+                }
+                @keyframes cursor-travel {
+                  from { transform: translateX(0); opacity: 1; }
+                  15%, to { transform: translateX(var(--line-width)); opacity: 0; }
+                }
+              }
+            </style>
+            <defs>
+              <clipPath id="type-build"><rect class="type-mask" x="166" y="156" width="107" height="32" style="--delay:150ms;--line-width:107px;--characters:7"/></clipPath>
+              <clipPath id="type-learn"><rect class="type-mask" x="166" y="191" width="107" height="32" style="--delay:1110ms;--line-width:107px;--characters:7"/></clipPath>
+              <clipPath id="type-create"><rect class="type-mask" x="166" y="226" width="123" height="32" style="--delay:2070ms;--line-width:123px;--characters:8"/></clipPath>
+              <pattern id="pixelgrain" width="9" height="9" patternUnits="userSpaceOnUse"><rect width="5" height="5" fill="#a5bedb" opacity=".28"/></pattern>
+            </defs>
+            <path d="M34 383h408" stroke="#27253a" stroke-width="5" stroke-linecap="square"/>
+            <g class="floating-folder" stroke="#242339" stroke-width="5" stroke-linejoin="miter">
+              <path d="M322 31h53l13 15h34v78h-100Z" fill="#ffd75b"/>
+              <path d="M322 46h100" fill="none"/><path d="M337 65h67v45h-67Z" fill="#ffeb96" stroke-width="3"/>
+              <path d="M408 50h10v70h-10" fill="#f08eab"/>
+            </g>
+            <g class="pixel-spark"><path d="M64 72h11v18h18v11H75v18H64v-18H46V90h18Z" fill="#f4bd1a" stroke="#202035" stroke-width="3"/></g>
+            <g class="pixel-spark-two"><path d="M407 169h8v12h12v8h-12v12h-8v-12h-12v-8h12Z" fill="#9dbcec"/></g>
+            <g class="crt-machine" stroke="#282538" stroke-width="5" stroke-linejoin="miter">
+              <path d="M133 119h221l43 25v176l-38 28H143l-10-28Z" fill="#99a7bf"/>
+              <path d="M119 112h236v214H119Z" fill="#e9e4e1"/>
+              <path d="M135 130h202v150H135Z" fill="#364e55"/>
+              <path d="M148 142h176v127H148Z" fill="#81bcb0" stroke-width="3"/>
+              <rect x="148" y="142" width="176" height="127" fill="url(#pixelgrain)" stroke="none"/>
+              <path d="M144 286h190" stroke="#aca9ad" stroke-width="4"/>
+              <path d="M147 305h47" stroke="#736d8b" stroke-width="4"/>
+              <rect x="288" y="300" width="11" height="10" fill="#f3c6d5" stroke-width="2"/>
+              <rect x="310" y="300" width="11" height="10" fill="#d6b4dd" stroke-width="2"/>
+              <path d="M147 329h189v27H147Z" fill="#c6bec4"/>
+              <path d="M165 356h164v13H165Z" fill="#8f8b9c"/>
+              <path d="M95 367h268l24 28H72Z" fill="#d2c7ce"/>
+              <path d="M106 372h251l13 14H92Z" fill="#ece4e4" stroke-width="3"/>
+              <path d="M120 378h222" stroke="#7f8195" stroke-width="3" stroke-dasharray="16 5"/>
+              <path d="M377 357c43 5 54 36 32 57-13 10-30 6-40 2" fill="none" stroke-width="3"/>
+              <path d="M357 414h26l7 20h-40Z" fill="#ede1dc" stroke-width="3"/>
+            </g>
+            <g class="crt-screen-words" font-family="monospace" fill="#effff5" font-size="25" font-weight="bold">
+              <text x="167" y="180" clip-path="url(#type-build)">&gt; BUILD</text>
+              <text x="167" y="215" clip-path="url(#type-learn)">&gt; LEARN</text>
+              <text x="167" y="250" clip-path="url(#type-create)">&gt; CREATE</text>
+              <rect class="type-cursor" x="167" y="160" width="8" height="22" style="--delay:150ms;--line-width:107px;--characters:7"/>
+              <rect class="type-cursor" x="167" y="195" width="8" height="22" style="--delay:1110ms;--line-width:107px;--characters:7"/>
+              <rect class="type-cursor" x="167" y="230" width="8" height="22" style="--delay:2070ms;--line-width:123px;--characters:8"/>
+            </g>
+            <g class="little-floppy" stroke="#242339" stroke-width="4">
+              <path d="M23 267h69v74H23Z" fill="#c8d2ef"/><path d="M37 270h39v24H37Z" fill="#f3f5fa"/><path d="M31 308h53v24H31Z" fill="#eaa4c2"/><path d="M48 313h19" stroke-width="3"/>
+            </g>
+          </svg>
